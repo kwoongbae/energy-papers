@@ -11,9 +11,10 @@
 ### 02. Paper Review
 
 - **전력시장 입찰 전략 관련 문헌**
-  - | Reference                                                                                    | Journal    | Review                                     |
-    | -------------------------------------------------------------------------------------------- | ---------- | ------------------------------------------ |
-    | [Herding et al. (2023)](https://www.sciencedirect.com/science/article/pii/S0306261923002118) | ***APEN*** | [review](./reviews/herding_et_al_2023.pdf) |
+  - | Reference                                                                                    | Journal                    | Review                                     |
+    | -------------------------------------------------------------------------------------------- | -------------------------- | ------------------------------------------ |
+    | [Herding et al. (2023)](https://www.sciencedirect.com/science/article/pii/S0306261923002118) | ***APEN***                 | [review](./reviews/herding_et_al_2023.pdf) |
+    | [Matsumoto and Sasanuma (2026)](https://www.sciencedirect.com/science/article/pii/S2214716026000382)                                                                | ***ORP*** |    [review](./reviews/matsumoto_and_sasanuma_2026.pdf), [formula](./reviews/matsumoto_and_sasanuma_2026_formula.pdf)                                        |
 
 ---
 
@@ -35,6 +36,7 @@
     | ***ANOR***       | [Annals of Operations Research](https://link.springer.com/journal/10479)                                                                           | 4.5           |
     | ***ISJ***        | [IEEE Systems Journal](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=4267003)                                                           | 4.4           |
     | ***EPSR***       | [Electric Power Systems Research](https://www.sciencedirect.com/journal/electric-power-systems-research)                                           | 4.2           |
+    | ***ORP***    | [Operations Research Perspectives](https://www.sciencedirect.com/journal/operations-research-perspectives)                                                                                                            | 3.7           |
     | ***HELIYON***    | [Heliyon](https://www.cell.com/heliyon)                                                                                                            | 3.6           |
     | ***OPRE***       | [Operations Research](https://pubsonline.informs.org/journal/opre)                                                                                 | 2.6           |
   - Impact factor: JCR 2024(2025년 6월 발표) 값을 제3자 집계 사이트(journalmetrics.org, EJOR은 EURO 연차보고서)에서 옮겨 적음. Clarivate JCR 원문은 확인하지 않음
